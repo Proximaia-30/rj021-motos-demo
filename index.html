@@ -1,0 +1,139 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>021 Motos | Realengo</title><meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="021 Motos"><meta property="og:image" content="img/og.jpg">
+<style>
+:root{--g:#c9a227;--g2:#f3d77a;--k:#0b0b0b;--c:#faf6ea}
+*{box-sizing:border-box;margin:0}body{background:var(--c);color:#111;font-family:Inter,system-ui,Arial,sans-serif;overflow-x:hidden}
+header{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:flex-end;padding:10px 14px}
+.btn{display:inline-flex;gap:9px;align-items:center;background:linear-gradient(135deg,var(--g2),var(--g));color:#111;font-weight:800;padding:13px 22px;border-radius:999px;text-decoration:none;font-size:15px;box-shadow:0 8px 24px #c9a22755}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.hero{min-height:100svh;display:grid;grid-template-columns:1fr;align-content:center;justify-items:center;text-align:center;padding:70px 20px 30px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 35%,#fff,var(--c) 65%)}
+.hero .logo{width:min(82vw,520px);max-height:56svh;object-fit:contain;animation:z 1.1s cubic-bezier(.2,.9,.2,1) both,fl 5s ease-in-out 1.1s infinite}
+@keyframes z{from{opacity:0;transform:translateY(80px) scale(.6) rotate(-4deg)}to{opacity:1;transform:none}}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.spark{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--g);opacity:0;animation:sp 3s infinite}
+@keyframes sp{50%{opacity:.9;transform:scale(2.2)}}
+h1{font-size:clamp(30px,6.5vw,64px);line-height:1;font-weight:900;margin:8px 0 10px;letter-spacing:-1px}
+.sub{max-width:520px;margin-bottom:18px;color:#444}
+.mq{background:var(--k);color:var(--g2);overflow:hidden;white-space:nowrap;padding:13px 0;font-weight:800;letter-spacing:4px;font-size:15px}
+.mq div{display:inline-block;animation:mq 30s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.race{height:320vh;position:relative;background:var(--k);color:#fff}
+.stk{position:sticky;top:0;height:100svh;overflow:hidden}
+.road{position:absolute;left:0;right:0;bottom:16svh;height:4px;background:repeating-linear-gradient(90deg,var(--g) 0 40px,transparent 40px 80px)}
+.bike{position:absolute;bottom:17svh;left:0;width:min(88vw,760px);will-change:transform}
+.bike img{width:100%;display:block;border-radius:18px;box-shadow:0 30px 60px #000a}
+.tag{position:absolute;top:13svh;left:5vw;right:5vw;transition:opacity .3s}
+.tag small{color:var(--g2);letter-spacing:4px;font-weight:700}.tag h2{font-size:clamp(34px,8vw,84px);line-height:.95;font-weight:900}.tag h2 span{color:var(--g2);display:block;font-size:.55em}
+.tag .btn{margin-top:18px}
+.ghost{position:absolute;right:-2vw;top:8svh;font-size:clamp(90px,26vw,320px);font-weight:900;color:#ffffff0d;line-height:1}
+section.cl{padding:80px 18px;background:var(--c)}
+h3{font-size:clamp(28px,5vw,46px);font-weight:900;margin-bottom:8px}h3 b{color:var(--g)}
+.rail{display:flex;gap:12px;overflow-x:auto;padding:26px 4px;scroll-snap-type:x mandatory}
+.rail img{height:min(60svh,460px);border-radius:16px;scroll-snap-align:start;flex:none;border:3px solid #fff;box-shadow:0 10px 30px #0003;opacity:0;transform:translateY(30px);transition:.6s}
+.rail img.in{opacity:1;transform:none}
+.cta{background:var(--k);color:#fff;text-align:center;padding:80px 18px}.cta p{margin:6px 0 20px;color:#ccc}
+footer{background:var(--k);padding:30px 18px 110px;text-align:center;color:#999;font-size:14px;border-top:1px solid #222}footer .soc{display:flex;gap:18px;justify-content:center;margin-bottom:12px}footer svg{width:30px;height:30px;fill:var(--g2)}
+.fab{position:fixed;right:14px;bottom:14px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px #0008}.fab svg{width:32px;height:32px;fill:#fff}
+#lgpd{position:fixed;left:10px;right:82px;bottom:10px;z-index:40;background:#fff;color:#111;border:1px solid #ddd;border-radius:12px;padding:10px 12px;font-size:13px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;box-shadow:0 6px 20px #0003}
+#lgpd button{border:0;border-radius:8px;padding:8px 14px;font-weight:700}#lgpd .a{background:var(--g);color:#111}#lgpd .r{background:#eee}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.race{height:auto}.stk{position:static;height:auto}.bike{position:relative;transform:none!important;margin:20px auto}.tag{position:static;padding:30px 5vw}.rail img{opacity:1;transform:none}}
+/* Próxima IA — pinned scroll product section (drop-in module)
+   Vars per brand: --px-accent, --px-bg1, --px-bg2 */
+.px{position:relative;height:340vh;background:linear-gradient(180deg,var(--px-bg1,#05070f),var(--px-bg2,#0b1226) 50%,var(--px-bg1,#05070f))}
+.px-stage{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.px-grid{position:absolute;inset:0;background-image:linear-gradient(var(--px-line,rgba(255,255,255,.05)) 1px,transparent 1px),linear-gradient(90deg,var(--px-line,rgba(255,255,255,.05)) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(70% 62% at 50% 45%,#000,transparent 78%)}
+.px-glow{position:absolute;left:50%;top:52%;width:min(72vw,760px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,var(--px-accent,#3D8BFF) 0%,transparent 62%);opacity:.16;filter:blur(10px)}
+.px-prod{position:relative;z-index:3;width:min(46vw,520px);will-change:transform,filter;filter:drop-shadow(0 40px 70px rgba(0,0,0,.6))}
+.px-prod img{width:100%;height:auto;display:block;border-radius:20px}
+.px-step{position:absolute;z-index:4;max-width:min(40vw,380px);opacity:0;transform:translateY(26px);transition:opacity .45s,transform .45s}
+.px-step.on{opacity:1;transform:none}
+.px-step h3{font:800 clamp(22px,3.4vw,40px)/1.05 var(--font-d,inherit);text-transform:uppercase;color:#fff;margin-bottom:10px}
+.px-step h3 em{font-style:normal;color:var(--px-accent,#3D8BFF)}
+.px-step p{color:rgba(255,255,255,.72);font-size:clamp(14px,1.6vw,17px);line-height:1.55}
+.px-step.s1{left:6vw;top:18vh}
+.px-step.s2{right:6vw;top:20vh;text-align:right}
+.px-step.s3{left:6vw;bottom:14vh}
+.px-bar{position:absolute;z-index:4;left:50%;bottom:34px;translate:-50% 0;width:min(240px,50vw);height:3px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
+.px-bar i{display:block;height:100%;width:0;background:var(--px-accent,#3D8BFF);border-radius:99px}
+.px-tag{position:absolute;z-index:4;top:12vh;left:50%;translate:-50% 0;font:700 11px/1 var(--font-d,inherit);letter-spacing:.26em;text-transform:uppercase;color:var(--px-accent,#3D8BFF);opacity:.85}
+@media (max-width:760px){
+  .px{height:300vh}
+  .px-prod{width:min(74vw,420px)}
+  .px-step{max-width:78vw}
+  .px-step.s1{left:7vw;top:19vh}.px-step h3{font-size:32px}.px-tag{top:11vh}
+  .px-step.s2{right:7vw;top:auto;bottom:16vh;text-align:right}
+  .px-step.s3{left:7vw;bottom:7vh}
+}
+@media (prefers-reduced-motion:reduce){
+  .px{height:auto;padding:80px 0}
+  .px-stage{position:static;height:auto;flex-direction:column;gap:30px;padding:20px}
+  .px-step{position:static;opacity:1;transform:none;margin:14px auto;text-align:center}
+  .px-bar{display:none}
+}
+</style></head><body><svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="wa" viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-1.9c1.8 1 3.800 1.500 5.600 1.500 6.900 0 12.600-5.600 12.600-12.500S22.900 3 16 3zm0 22.800c-1.800 0-3.600-.5-5.100-1.400l-.4-.2-4.400 1.100 1.200-4.300-.3-.4a10 10 0 0 1-1.600-5.500C5.400 9.800 10.100 5.300 16 5.300s10.600 4.500 10.600 10.200S21.900 25.800 16 25.800zm5.800-7.500c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.600 8.600 0 0 1-4.300-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.500 1.100 2.900 1.200 3.100c.2.200 2.100 3.300 5.200 4.500 1.900.8 2.700.9 3.600.8.600-.1 1.900-.8 2.100-1.500.3-.7.300-1.400.2-1.500s-.3-.2-.6-.4z"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><path d="M12 2.200c3.200 0 3.600 0 4.800.1 3.300.1 4.800 1.700 4.900 4.900.1 1.300.1 1.600.1 4.800s0 3.600-.1 4.800c-.1 3.200-1.700 4.800-4.900 4.900-1.300.1-1.600.1-4.800.1s-3.600 0-4.800-.1c-3.300-.1-4.800-1.700-4.900-4.900C2.200 15.600 2.200 15.200 2.200 12s0-3.600.1-4.800C2.400 3.900 4 2.400 7.200 2.300 8.400 2.200 8.800 2.200 12 2.200zM12 0C8.700 0 8.300 0 7.100.1 2.700.3.300 2.700.1 7.100 0 8.300 0 8.700 0 12s0 3.700.1 4.900c.2 4.400 2.600 6.800 7 7C8.300 24 8.700 24 12 24s3.700 0 4.900-.1c4.400-.2 6.800-2.600 7-7 .1-1.200.1-1.600.1-4.900s0-3.700-.1-4.900c-.2-4.400-2.600-6.800-7-7C15.700 0 15.300 0 12 0zm0 5.800a6.200 6.200 0 1 0 0 12.400 6.200 6.200 0 0 0 0-12.400zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.400-11.800a1.400 1.400 0 1 0 0 2.900 1.400 1.400 0 0 0 0-2.900z"/></symbol></defs></svg>
+<header><a class="btn" href="https://ig.me/m/rj021motos" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Falar com a loja</a></header>
+<div class="hero"><i class="spark" style="left:12%;top:25%"></i><i class="spark" style="left:85%;top:30%;animation-delay:1s"></i><i class="spark" style="left:70%;top:70%;animation-delay:2s"></i><i class="spark" style="left:20%;top:75%;animation-delay:.6s"></i>
+<img class="logo" src="img/logo.webp" alt="Logo 021 Motos"><h1>Realizando o seu sonho</h1><p class="sub">Pronta entrega, capacete e tanque. Av. Santa Cruz, 203, Realengo.</p><a class="btn" href="https://ig.me/m/rj021motos" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Chamar a loja</a></div>
+<div class="mq"><div>PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO &bull; PRONTA ENTREGA &bull; CAPACETE E TANQUE &bull; HONDA &bull; YAMAHA &bull; REALENGO</div></div>
+<div class="race" id="race"><div class="stk"><div class="ghost" id="gh">01</div>
+<div class="tag" id="t0"><small>HONDA</small><h2>CB 300F<span>Twister</span></h2><a class="btn" href="https://ig.me/m/rj021motos" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar</a></div>
+<div class="tag" id="t1" style="opacity:0"><small>YAMAHA</small><h2>NMAX<span>NMAX 160, identificada por IA, conferir versão</span></h2><a class="btn" href="https://ig.me/m/rj021motos" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar</a></div>
+<div class="road"></div>
+<div class="bike" id="b0"><img src="img/cb300.webp" alt="Honda CB 300F"></div>
+<div class="bike" id="b1"><img src="img/nmax.webp" alt="Yamaha NMAX"></div></div></div>
+<section class="px" id="giro" style="--px-accent:#f3d77a;--px-bg1:#0b0b0b;--px-bg2:#1c1606"><div class="px-stage"><div class="px-grid" aria-hidden="true"></div><div class="px-glow" aria-hidden="true"></div><span class="px-tag">Role para ver</span><div class="px-prod"><img src="img/nmax.webp" alt="Yamaha NMAX 160 preta, identificada por IA, conferir versão"></div><div class="px-step s1"><h3>Yamaha <em>NMAX 160</em></h3><p>Scooter urbana para o dia a dia. Modelo identificado por IA, confira a versão com a loja.</p></div><div class="px-step s2"><h3>Conforto para a <em>cidade</em></h3><p>Veja cores e versões disponíveis direto com a equipe.</p></div><div class="px-step s3"><h3>Fale com a <em>loja</em></h3><p>Chame no Instagram e tire suas dúvidas.</p></div><div class="px-bar" aria-hidden="true"><i></i></div></div></section>
+<section class="cl"><div style="max-width:1100px;margin:auto"><h3>Clientes que <b>levaram a sua</b></h3><p style="color:#555">Entregas reais da 021 Motos. Arraste.</p></div><div class="rail"><img loading="lazy" src="img/c/0.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/1.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/2.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/3.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/4.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/5.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/6.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/7.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/8.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/9.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/10.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/11.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/12.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/13.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/14.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/15.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/16.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/17.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/18.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/19.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/20.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/21.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/22.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/23.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/24.webp" alt="Cliente com moto nova"><img loading="lazy" src="img/c/25.webp" alt="Cliente com moto nova"></div></section>
+<section class="cta"><h3>Vem tirar o <b>sonho do papel</b></h3><p>Fale com a equipe e faça sua simulação.</p><a class="btn" href="https://ig.me/m/rj021motos" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Chamar a loja</a></section>
+<footer><div class="soc"><a href="https://ig.me/m/rj021motos" aria-label="WhatsApp" target="_blank" rel="noopener"><svg><use href="#wa"/></svg></a><a href="https://www.instagram.com/rj021motos/" aria-label="Instagram" target="_blank" rel="noopener"><svg><use href="#ig"/></svg></a></div>Demo feita pela Próxima IA</footer>
+<a class="fab" href="https://ig.me/m/rj021motos" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<div id="lgpd" hidden><span>Usamos cookies para melhorar sua experiência. Você aceita?</span><button class="a">Aceitar</button><button class="r">Recusar</button></div>
+<script>
+const R=document.getElementById('race'),B=[b0,b1],T=[t0,t1];
+function f(){const h=R.offsetHeight-innerHeight;const p=Math.min(1,Math.max(0,(scrollY-R.offsetTop)/h));const w=innerWidth;
+B.forEach((b,i)=>{const s=i*.5,q=Math.min(1,Math.max(0,(p-s)/.5));const bw=b.offsetWidth;const x=-bw+(w+bw)*q;b.style.transform=`translateX(${x}px)`;b.style.opacity=(p>=s&&p<=s+.5)||(i==0&&p<.5)?1:0});
+if(p<.02){b0.style.transform=`translateX(${(w-b0.offsetWidth)/2}px)`;b0.style.opacity=1}
+T[0].style.opacity=p<.5?1:0;T[1].style.opacity=p<.5?0:1;gh.textContent=p<.5?'01':'02'}
+addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});document.querySelectorAll('.rail img').forEach(i=>io.observe(i));
+const L=document.getElementById('lgpd');if(!localStorage.getItem('ck'))L.hidden=false;L.querySelectorAll('button').forEach(x=>x.onclick=()=>{localStorage.setItem('ck',x.className);L.hidden=true});
+</script><script>// Próxima IA — pinned scroll product motion. Needs: .px > .px-stage > .px-prod (+ .px-step, .px-bar i)
+// Optional frame rotation: window.PIN_FRAMES = [url,...] on the section via data attr handled below.
+(function(){
+  var sec=document.querySelector('.px'); if(!sec) return;
+  var prod=sec.querySelector('.px-prod');
+  var img=prod.querySelector('img');
+  var steps=[].slice.call(sec.querySelectorAll('.px-step'));
+  var bar=sec.querySelector('.px-bar i');
+  var frames=(sec.getAttribute('data-frames')||'').split('|').filter(Boolean);
+  var base=img.getAttribute('src');
+  if(frames.length){ frames.forEach(function(u){ var i=new Image(); i.src=u; }); }
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce) return;
+  function clamp(v,a,b){ return v<a?a:(v>b?b:v); }
+  function onScroll(){
+    var r=sec.getBoundingClientRect();
+    var total=r.height-window.innerHeight;
+    var p=clamp(-r.top/total,0,1);
+    // product crosses the stage: left -> center -> right, with tilt + subtle scale
+    var x=(p*2-1)*38;            // -38vw .. +38vw
+    var rot=(p*2-1)*14;          // -14deg .. +14deg
+    var sc=1+Math.sin(p*Math.PI)*0.12;
+    prod.style.transform='translateX('+x+'vw) rotate('+rot+'deg) scale('+sc+')';
+    if(bar) bar.style.width=(p*100)+'%';
+    // angle frame scrub
+    if(frames.length){
+      var idx=Math.min(frames.length-1,Math.floor(p*frames.length));
+      var u=frames[idx];
+      if(img.getAttribute('src')!==u) img.setAttribute('src',u);
+    }
+    // steps: thirds
+    var active=p<0.33?0:(p<0.72?1:2);
+    steps.forEach(function(s,i){ s.classList.toggle('on',i===active); });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  onScroll();
+})();
+</script></body></html>
